@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gold Savings Dashboard</title>
+<meta name="description" content="Free, open-source dashboard to protect your savings with gold: live prices in your currency, trends, honest forecasts and a data-driven buying plan.">
+<meta name="theme-color" content="#1f1a10">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <h1 data-i18n="title">لوحة الادخار بالذهب</h1>
+    <p class="muted small"><span data-i18n="updated">آخر تحديث</span>: <span id="updated">—</span></p>
+  </div>
+  <div class="controls">
+    <label class="ctl"><span data-i18n="language">اللغة</span>
+      <select id="lang">
+        <option value="ar">العربية</option>
+        <option value="en">English</option>
+        <option value="fr">Français</option>
+        <option value="tr">Türkçe</option>
+      </select>
+    </label>
+    <label class="ctl"><span data-i18n="currency">العملة</span>
+      <select id="cur"></select>
+    </label>
+    <button type="button" id="print" class="btn" data-i18n="print">طباعة / PDF</button>
+  </div>
+</header>
+
+<main>
+  <p id="error" class="card warn" hidden></p>
+  <p id="take" class="take">…</p>
+
+  <section class="kpis" id="kpis"></section>
+
+  <section class="card" id="rate-card">
+    <h2 data-i18n="rate.title">سعر الصرف</h2>
+    <p class="muted" id="rate-info">—</p>
+    <form id="rate-form" class="row">
+      <label for="rate-input" data-i18n="rate.custom">سعر الدولار في السوق عندك (اختياري)</label>
+      <input id="rate-input" type="number" min="0" step="any" inputmode="decimal">
+      <button class="btn primary" type="submit" data-i18n="save">حفظ</button>
+      <button class="btn" type="button" id="rate-clear" data-i18n="clear">مسح</button>
+    </form>
+  </section>
+
+  <section class="card" id="plan">
+    <h2 data-i18n="plan.title">خطة الشراء اليوم، محسوبة من البيانات</h2>
+    <p class="muted" data-i18n="plan.intro">…</p>
+    <p class="take" id="plan-take">…</p>
+    <form id="budget-form" class="row">
+      <label for="budget-input" id="budget-label">…</label>
+      <input id="budget-input" type="number" min="0" step="any" inputmode="decimal">
+      <button class="btn primary" type="submit" data-i18n="save">حفظ</button>
+    </form>
+    <div class="tablewrap"><table id="plan-table"></table></div>
+    <p class="muted small" data-i18n="plan.rule5">…</p>
+    <h3 data-i18n="plan.rules">القواعد التي طُبّقت اليوم</h3>
+    <div class="tablewrap"><table id="rules-table"></table></div>
+    <p class="muted small" data-i18n="plan.how">…</p>
+  </section>
+
+  <div class="grid2">
+    <section class="card" id="today">
+      <h2 data-i18n="today.title">حركة السعر خلال آخر جلسة</h2>
+      <p class="muted small" data-i18n="today.sub">…</p>
+      <div class="chart" id="chart-today"></div>
+      <p class="muted small" id="today-stats">—</p>
+    </section>
+    <section class="card" id="changes">
+      <h2 data-i18n="changes.title">كم تغيّر السعر؟</h2>
+      <p class="muted small" data-i18n="changes.sub">…</p>
+      <div class="tablewrap"><table id="changes-table"></table></div>
+    </section>
+  </div>
+
+  <section class="card pagebreak" id="trend">
+    <h2 data-i18n="trend.title">اتجاه السعر عبر الزمن</h2>
+    <p class="muted small" data-i18n="trend.sub">…</p>
+    <div class="ranges" id="ranges" role="group"></div>
+    <div class="chart" id="chart-trend"></div>
+  </section>
+
+  <section class="card pagebreak" id="forecast">
+    <h2 data-i18n="fc.title">التوقع القريب</h2>
+    <p class="muted note" data-i18n="fc.warn">…</p>
+    <div class="chart" id="chart-fc"></div>
+    <div class="tablewrap"><table id="fc-table"></table></div>
+    <dl class="stats" id="signals"></dl>
+    <p class="muted small" data-i18n="fc.signals">…</p>
+  </section>
+
+  <section class="card" id="accuracy">
+    <h2 data-i18n="acc.title">لأي درجة يمكن الوثوق بالتوقع؟</h2>
+    <p class="muted small" data-i18n="acc.sub">…</p>
+    <p class="take" id="acc-take">…</p>
+    <div class="tablewrap"><table id="acc-table"></table></div>
+  </section>
+
+  <section class="card pagebreak" id="ledger">
+    <h2 data-i18n="led.title">ذهبي</h2>
+    <p class="muted small" data-i18n="led.sub">…</p>
+    <form id="led-form" class="row wrap">
+      <label><span data-i18n="led.date">التاريخ</span><input id="led-date" type="date" required></label>
+      <label><span data-i18n="led.grams">الوزن (غرام)</span><input id="led-grams" type="number" min="0" step="any" inputmode="decimal" required></label>
+      <label><span data-i18n="led.karat">العيار</span>
+        <select id="led-karat"><option>24</option><option>22</option><option selected>21</option><option>18</option><option>14</option></select></label>
+      <label><span id="led-paid-label">المبلغ المدفوع</span><input id="led-paid" type="number" min="0" step="any" inputmode="decimal" required></label>
+      <button class="btn primary" type="submit" data-i18n="led.add">إضافة</button>
+    </form>
+    <p class="take" id="led-take">—</p>
+    <div class="tablewrap"><table id="led-table"></table></div>
+    <p class="muted small" data-i18n="led.privacy">…</p>
+  </section>
+
+  <details class="card" id="tips">
+    <summary data-i18n="tips.title">نصائح للادخار بالذهب</summary>
+    <ul id="tips-list"></ul>
+  </details>
+
+  <details class="card" id="method">
+    <summary data-i18n="method.title">كيف تُحسب الأرقام ومن أين تأتي</summary>
+    <ul id="method-list"></ul>
+    <h3 data-i18n="sources">المصادر</h3>
+    <ul id="sources-list"></ul>
+  </details>
+
+  <p class="muted small disclaimer" data-i18n="disclaimer">…</p>
+</main>
+
+<footer class="muted small">
+  <a href="https://github.com/madihabarutji-source/gold-savings-dashboard" data-i18n="footer.code">الكود مفتوح المصدر على GitHub</a>
+</footer>
+
+<script src="i18n.js"></script>
+<script src="app.js"></script>

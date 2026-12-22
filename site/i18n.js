@@ -87,6 +87,7 @@ const I18N = {
     'm.7': 'Data are refreshed every hour by an automatic job and saved in one small file, so the page loads fast on slow networks and works offline.',
     disclaimer: 'For information and education only, not financial advice. Prices are indicative; your jeweller’s price will differ. Decide according to your own situation.',
     'footer.code': 'Open-source code on GitHub',
+    'footer.by': 'Made by Madiha Barutji',
     nodata: 'No data for this period.', stale: 'last updated {at}', partial: 'Some data could not be refreshed this hour; the last saved values are shown.', loadfail: 'Could not load the data. Check your connection and reload.',
   },
 
@@ -175,6 +176,7 @@ const I18N = {
     'm.7': 'تتحدّث البيانات كل ساعة بعملية آلية وتُحفظ في ملف صغير واحد، لذلك تفتح الصفحة بسرعة على الشبكات البطيئة وتعمل دون اتصال.',
     disclaimer: 'للمعلومات والتعليم فقط، وليست استشارة مالية. الأسعار استرشادية، وسعر الصائغ سيختلف. قرّر بحسب وضعك.',
     'footer.code': 'الكود مفتوح المصدر على GitHub',
+    'footer.by': 'إعداد: مديحة بارتجي',
     nodata: 'لا بيانات لهذه الفترة.', stale: 'آخر تحديث {at}', partial: 'تعذّر تحديث بعض البيانات هذه الساعة، وتظهر آخر قيم محفوظة.', loadfail: 'تعذّر تحميل البيانات. تحقق من الاتصال وأعد التحميل.',
   },
 
@@ -263,6 +265,7 @@ const I18N = {
     'm.7': "Les données sont actualisées chaque heure par une tâche automatique et stockées dans un petit fichier : la page se charge vite sur un réseau lent et fonctionne hors ligne.",
     disclaimer: "À titre d'information uniquement, pas un conseil financier. Les prix sont indicatifs ; celui de votre bijoutier sera différent.",
     'footer.code': 'Code open source sur GitHub',
+    'footer.by': 'Réalisé par Madiha Barutji',
     nodata: 'Pas de données pour cette période.', stale: 'dernière mise à jour {at}', partial: "Certaines données n'ont pas pu être actualisées ; les dernières valeurs sont affichées.", loadfail: 'Impossible de charger les données. Vérifiez votre connexion et rechargez.',
   },
 
@@ -351,6 +354,7 @@ const I18N = {
     'm.7': 'Veriler her saat otomatik olarak güncellenir ve tek bir küçük dosyada saklanır; sayfa yavaş ağda hızlı açılır ve çevrimdışı çalışır.',
     disclaimer: 'Yalnızca bilgi amaçlıdır, yatırım tavsiyesi değildir. Fiyatlar göstergedir; kuyumcunuzun fiyatı farklı olacaktır.',
     'footer.code': 'GitHub’da açık kaynak kod',
+    'footer.by': 'Hazırlayan: Madiha Barutji',
     nodata: 'Bu dönem için veri yok.', stale: 'son güncelleme {at}', partial: 'Bazı veriler bu saat güncellenemedi; son kayıtlı değerler gösteriliyor.', loadfail: 'Veriler yüklenemedi. Bağlantınızı kontrol edip yeniden yükleyin.',
   },
 };

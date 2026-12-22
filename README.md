@@ -5,6 +5,8 @@ It shows today's gold price per ounce and per gram (24K, 22K, 21K, 18K) in your 
 how the price changed over a day, a week, a month and up to 50 years, a short-term forecast
 with an honest accuracy record, and a buying plan computed from the data by published rules.
 
+Made by **Madiha Barutji**.
+
 **Live site:** https://madihabarutji-source.github.io/gold-savings-dashboard/
 
 Languages: العربية · English · Français · Türkçe. Works offline once opened, and prints to PDF.
@@ -95,6 +97,8 @@ price will differ. Gold can fall for months or years.
 ---
 
 ## بالعربية
+
+من إعداد **مديحة بارتجي**.
 
 صفحة مجانية وسريعة لمن يدّخر مبالغ صغيرة بشراء الذهب. تعرض سعر الأونصة والغرام (عيار 24 و22 و21 و18) بعملتك،
 وتغيّر السعر من يوم حتى 50 سنة، وتوقعاً قريباً مع سجل صادق لدقته، وخطة شراء محسوبة من البيانات بقواعد معلنة.

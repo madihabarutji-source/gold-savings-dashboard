@@ -4,8 +4,8 @@
 const I18N = {
   en: {
     title: 'Gold Savings Dashboard',
-    'seo.title': 'Gold price today per gram (24K, 22K, 21K, 18K) in your currency | Gold Savings Dashboard',
-    'seo.desc': 'Today\'s gold price per gram and ounce in your currency, updated hourly, with price changes, an honest short-term forecast and a data-driven buying plan for small savers. Free and open source.',
+    'seo.title': 'Gold price forecast and buying plan for small savers, gram price in your currency | Gold Savings Dashboard',
+    'seo.desc': 'When should you buy gold? A short-term gold forecast that shows its own tested accuracy, a buying plan computed from the data, and today\'s gram price (24K–18K) in your currency, updated hourly. Free and open source.',
     'inst.title': 'Add it to your home screen and use it on your phone',
     'inst.sub': 'It opens like an app with one tap: no app store, no sign-up, and it works offline with the last saved prices.',
     'inst.btn': 'Install the app',
@@ -93,8 +93,8 @@ const I18N = {
 
   ar: {
     title: 'لوحة الادخار بالذهب',
-    'seo.title': 'سعر الذهب اليوم بالليرة السورية والدولار، غرام عيار 21 و24 | لوحة الادخار بالذهب',
-    'seo.desc': 'سعر غرام الذهب اليوم عيار 24 و22 و21 و18 بعملتك (ليرة سورية، دولار، يورو، ليرة تركية وغيرها)، يتحدّث كل ساعة، مع تغيّرات السعر وتوقع قريب وخطة شراء للادخار بمبالغ صغيرة. مجاني ومفتوح المصدر.',
+    'seo.title': 'توقع سعر الذهب ونصيحة الشراء للادخار، وسعر الغرام بالليرة السورية والدولار | لوحة الادخار بالذهب',
+    'seo.desc': 'متى أشتري الذهب؟ توقع قريب لسعر الذهب مع نسبة دقته المجرّبة، وخطة شراء محسوبة من البيانات لمدخراتك، وسعر غرام الذهب اليوم عيار 24 و22 و21 و18 بعملتك (ليرة سورية، دولار، يورو، ليرة تركية وغيرها)، يتحدّث كل ساعة. مجاني ومفتوح المصدر.',
     'inst.title': 'ثبّتها على شاشتك الرئيسية واستعملها من الموبايل',
     'inst.sub': 'تفتح مثل التطبيق بلمسة، بلا متجر تطبيقات ولا تسجيل، وتعمل دون إنترنت بآخر أسعار محفوظة.',
     'inst.btn': 'ثبّت التطبيق',
@@ -182,8 +182,8 @@ const I18N = {
 
   fr: {
     title: 'Tableau de bord : épargner en or',
-    'seo.title': 'Prix de l\'or aujourd\'hui au gramme (24, 22, 21, 18 carats) dans votre devise | Épargner en or',
-    'seo.desc': 'Prix de l\'or au gramme et à l\'once dans votre devise, mis à jour chaque heure, avec variations, prévision honnête à court terme et plan d\'achat pour les petits épargnants. Gratuit et open source.',
+    'seo.title': 'Prévision du prix de l\'or et plan d\'achat pour petits épargnants, prix au gramme dans votre devise',
+    'seo.desc': 'Quand acheter de l\'or ? Une prévision à court terme qui affiche sa précision testée, un plan d\'achat calculé à partir des données, et le prix du gramme (24 à 18 carats) dans votre devise, mis à jour chaque heure. Gratuit et open source.',
     'inst.title': 'Ajoutez-la à l\'écran d\'accueil et utilisez-la sur votre téléphone',
     'inst.sub': 'Elle s\'ouvre comme une application d\'un geste : sans boutique, sans inscription, et fonctionne hors ligne avec les derniers prix enregistrés.',
     'inst.btn': 'Installer l\'application',
@@ -271,8 +271,8 @@ const I18N = {
 
   tr: {
     title: 'Altınla Birikim Paneli',
-    'seo.title': 'Bugün gram altın fiyatı (24, 22, 21, 18 ayar) kendi para biriminizde | Altınla Birikim Paneli',
-    'seo.desc': 'Gram ve ons altın fiyatı kendi para biriminizde, her saat güncellenir; fiyat değişimleri, dürüst kısa vadeli tahmin ve küçük birikimciler için veriye dayalı alım planı. Ücretsiz ve açık kaynak.',
+    'seo.title': 'Altın fiyatı tahmini ve küçük birikimciler için alım planı, gram altın kendi para biriminizde',
+    'seo.desc': 'Altın ne zaman alınır? Test edilmiş isabet oranını gösteren kısa vadeli altın tahmini, verilerden hesaplanan alım planı ve bugünkü gram altın fiyatı (24–18 ayar) kendi para biriminizde, her saat güncellenir. Ücretsiz ve açık kaynak.',
     'inst.title': 'Ana ekrana ekleyin ve telefondan kullanın',
     'inst.sub': 'Tek dokunuşla uygulama gibi açılır: uygulama mağazası ve kayıt gerekmez, çevrimdışı son kayıtlı fiyatlarla çalışır.',
     'inst.btn': 'Uygulamayı yükle',

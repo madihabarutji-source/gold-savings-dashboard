@@ -12,8 +12,10 @@ const store = {
   set(k, v) { try { localStorage.setItem('gsd.' + k, JSON.stringify(v)); } catch { /* private mode */ } },
 };
 
+// A ?lang=xx link (shared or from search) wins over the saved choice.
+const URL_LANG = new URLSearchParams(location.search).get('lang');
 const S = {
-  lang: store.get('lang', (navigator.language || 'ar').slice(0, 2)),
+  lang: URL_LANG || store.get('lang', (navigator.language || 'ar').slice(0, 2)),
   cur: store.get('cur', 'USD'),
   custom: store.get('custom', {}), // { CUR: units of CUR per USD }
   budget: store.get('budget', {}), // { CUR: amount }
@@ -210,7 +212,13 @@ function render() {
   const D = S.data, A = S.A;
   document.documentElement.lang = S.lang;
   document.documentElement.dir = RTL.includes(S.lang) ? 'rtl' : 'ltr';
-  document.title = t('title');
+  document.title = t('seo.title');
+  document.querySelector('meta[name="description"]')?.setAttribute('content', t('seo.desc'));
+  // Keep the address shareable: it always names the language on screen.
+  const u = new URL(location.href);
+  // Arabic is the default page, so its address stays clean; other languages get ?lang=xx.
+  const want = S.lang === 'ar' ? null : S.lang;
+  if (u.searchParams.get('lang') !== want) { want ? u.searchParams.set('lang', want) : u.searchParams.delete('lang'); history.replaceState(null, '', u); }
   document.querySelectorAll('[data-i18n]').forEach((e) => { e.textContent = t(e.dataset.i18n); });
   $('lang').value = S.lang;
   $('updated').textContent = D ? dfmt(D.generated, { dateStyle: 'medium', timeStyle: 'short' }) + ' UTC' : '—';

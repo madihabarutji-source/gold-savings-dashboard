@@ -9,6 +9,12 @@ with an honest accuracy record, and a buying plan computed from the data by publ
 
 Languages: العربية · English · Français · Türkçe. Works offline once opened, and prints to PDF.
 
+Direct links: [العربية](https://madihabarutji-source.github.io/gold-savings-dashboard/) · [English](https://madihabarutji-source.github.io/gold-savings-dashboard/?lang=en) · [Français](https://madihabarutji-source.github.io/gold-savings-dashboard/?lang=fr) · [Türkçe](https://madihabarutji-source.github.io/gold-savings-dashboard/?lang=tr)
+
+| English | العربية |
+|---|---|
+| ![Dashboard in English](docs/screenshot-en.png) | ![اللوحة بالعربية](docs/screenshot-ar.png) |
+
 ## What it does
 
 | Section | What you get |
@@ -76,7 +82,8 @@ Node 20+ is needed. To publish your own copy: fork, then in **Settings → Pages
 
 1. In `site/i18n.js`, copy the `en` block, give it the language code and translate the values (keep `{placeholders}`).
 2. Add an `<option>` in the language list in `site/index.html`.
-3. Add the locale in `LOCALES` at the top of `site/app.js` (and add it to `RTL` if it is written right to left).
+3. Add `'seo.title'` and `'seo.desc'` (what people type in search in that language), an `hreflang` link in `site/index.html` and a URL in `site/sitemap.xml`.
+4. Add the locale in `LOCALES` at the top of `site/app.js` (and add it to `RTL` if it is written right to left).
 
 Pull requests for new languages and currencies are welcome.
 

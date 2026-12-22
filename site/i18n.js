@@ -4,6 +4,8 @@
 const I18N = {
   en: {
     title: 'Gold Savings Dashboard',
+    'seo.title': 'Gold price today per gram (24K, 22K, 21K, 18K) in your currency | Gold Savings Dashboard',
+    'seo.desc': 'Today\'s gold price per gram and ounce in your currency, updated hourly, with price changes, an honest short-term forecast and a data-driven buying plan for small savers. Free and open source.',
     updated: 'Updated', language: 'Language', currency: 'Currency', print: 'Print / PDF', save: 'Save', clear: 'Clear',
     take: 'An ounce of gold costs {oz} today, and a gram of 21-karat gold is worth {g21} in pure gold. Over the last month the price changed {m1}; it is {off}% below its one-year high. Short-term trend: {trend}.',
     'trend.flat': 'sideways (no clear direction)', 'trend.up': 'rising', 'trend.down': 'falling',
@@ -72,6 +74,8 @@ const I18N = {
 
   ar: {
     title: 'لوحة الادخار بالذهب',
+    'seo.title': 'سعر الذهب اليوم بالليرة السورية والدولار، غرام عيار 21 و24 | لوحة الادخار بالذهب',
+    'seo.desc': 'سعر غرام الذهب اليوم عيار 24 و22 و21 و18 بعملتك (ليرة سورية، دولار، يورو، ليرة تركية وغيرها)، يتحدّث كل ساعة، مع تغيّرات السعر وتوقع قريب وخطة شراء للادخار بمبالغ صغيرة. مجاني ومفتوح المصدر.',
     updated: 'آخر تحديث', language: 'اللغة', currency: 'العملة', print: 'طباعة / PDF', save: 'حفظ', clear: 'مسح',
     take: 'سعر أونصة الذهب اليوم {oz}، وغرام عيار 21 يساوي {g21} من الذهب الصافي. تغيّر السعر خلال آخر شهر {m1}، وهو أقل من أعلى سعر خلال سنة بنسبة {off}%. الاتجاه القريب: {trend}.',
     'trend.flat': 'عرضي (بلا اتجاه واضح)', 'trend.up': 'صاعد', 'trend.down': 'هابط',
@@ -140,6 +144,8 @@ const I18N = {
 
   fr: {
     title: 'Tableau de bord : épargner en or',
+    'seo.title': 'Prix de l\'or aujourd\'hui au gramme (24, 22, 21, 18 carats) dans votre devise | Épargner en or',
+    'seo.desc': 'Prix de l\'or au gramme et à l\'once dans votre devise, mis à jour chaque heure, avec variations, prévision honnête à court terme et plan d\'achat pour les petits épargnants. Gratuit et open source.',
     updated: 'Mis à jour', language: 'Langue', currency: 'Devise', print: 'Imprimer / PDF', save: 'Enregistrer', clear: 'Effacer',
     take: "Une once d'or coûte {oz} aujourd'hui, et un gramme d'or 21 carats vaut {g21} en or pur. Sur le dernier mois, le prix a varié de {m1} ; il est {off} % sous son plus haut sur un an. Tendance à court terme : {trend}.",
     'trend.flat': 'stable (sans direction nette)', 'trend.up': 'en hausse', 'trend.down': 'en baisse',
@@ -208,6 +214,8 @@ const I18N = {
 
   tr: {
     title: 'Altınla Birikim Paneli',
+    'seo.title': 'Bugün gram altın fiyatı (24, 22, 21, 18 ayar) kendi para biriminizde | Altınla Birikim Paneli',
+    'seo.desc': 'Gram ve ons altın fiyatı kendi para biriminizde, her saat güncellenir; fiyat değişimleri, dürüst kısa vadeli tahmin ve küçük birikimciler için veriye dayalı alım planı. Ücretsiz ve açık kaynak.',
     updated: 'Güncellendi', language: 'Dil', currency: 'Para birimi', print: 'Yazdır / PDF', save: 'Kaydet', clear: 'Temizle',
     take: 'Bugün bir ons altın {oz}, 21 ayar bir gram altının saf altın değeri {g21}. Son bir ayda fiyat {m1} değişti; bir yıllık zirvesinin %{off} altında. Kısa vadeli eğilim: {trend}.',
     'trend.flat': 'yatay (belirgin yön yok)', 'trend.up': 'yükselişte', 'trend.down': 'düşüşte',

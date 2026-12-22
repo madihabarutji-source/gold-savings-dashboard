@@ -383,4 +383,22 @@ fetch('data/gold.json', { cache: 'no-cache' })
   .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
   .then((d) => { S.data = d; S.A = analyze(d); render(); })
   .catch(() => { $('error').hidden = false; $('error').textContent = t('loadfail'); });
+// ---------- install on the home screen ----------
+(function install() {
+  const standalone = matchMedia('(display-mode: standalone)').matches || navigator.standalone;
+  const card = $('install');
+  if (standalone) { card.hidden = true; return; } // already opened as an app
+  const ua = navigator.userAgent;
+  const ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  const mobile = ios || /Android|Mobi/.test(ua);
+  // Show the steps for this phone first, and open the card on phones.
+  if (ios) card.insertBefore($('inst-ios'), $('inst-android'));
+  if (mobile) card.open = true;
+  // Chrome and Edge on Android (and desktop) offer a one-tap install.
+  let prompt = null;
+  addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); prompt = e; $('inst-btn').hidden = false; });
+  $('inst-btn').addEventListener('click', async () => { if (!prompt) return; prompt.prompt(); await prompt.userChoice; prompt = null; $('inst-btn').hidden = true; });
+  addEventListener('appinstalled', () => { card.hidden = true; });
+})();
+
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});

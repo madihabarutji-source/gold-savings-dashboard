@@ -1,7 +1,7 @@
 // Offline support: the app shell is cached; the data file is fetched fresh when online
 // and served from the cache when offline, so the last known prices still show.
-const CACHE = 'gsd-v1';
-const SHELL = ['./', 'index.html', 'styles.css', 'i18n.js', 'app.js', 'icon.svg', 'manifest.webmanifest'];
+const CACHE = 'gsd-v2';
+const SHELL = ['./', 'index.html', 'styles.css', 'i18n.js', 'app.js', 'icon.svg', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png', 'manifest.webmanifest'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));

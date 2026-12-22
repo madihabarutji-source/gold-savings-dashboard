@@ -29,6 +29,10 @@
 <meta name="theme-color" content="#1f1a10">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="ذهب">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -138,6 +142,16 @@
     <div class="tablewrap"><table id="led-table"></table></div>
     <p class="muted small" data-i18n="led.privacy">…</p>
   </section>
+
+  <details class="card" id="install">
+    <summary data-i18n="inst.title">ثبّتها على شاشتك الرئيسية</summary>
+    <p class="muted" data-i18n="inst.sub"></p>
+    <p><button class="btn primary" id="inst-btn" type="button" hidden data-i18n="inst.btn">ثبّت التطبيق</button></p>
+    <div class="inst-os" id="inst-android"><h3 data-i18n="inst.android"></h3><ol><li data-i18n="inst.a.1"></li><li data-i18n="inst.a.2"></li><li data-i18n="inst.a.3"></li></ol></div>
+    <div class="inst-os" id="inst-ios"><h3 data-i18n="inst.ios"></h3><ol><li data-i18n="inst.i.1"></li><li data-i18n="inst.i.2"></li><li data-i18n="inst.i.3"></li></ol></div>
+    <h3 data-i18n="inst.use"></h3>
+    <ul><li data-i18n="inst.u.1"></li><li data-i18n="inst.u.2"></li><li data-i18n="inst.u.3"></li><li data-i18n="inst.u.4"></li><li data-i18n="inst.u.5"></li><li data-i18n="inst.u.6"></li></ul>
+  </details>
 
   <details class="card" id="tips">
     <summary data-i18n="tips.title">نصائح للادخار بالذهب</summary>
